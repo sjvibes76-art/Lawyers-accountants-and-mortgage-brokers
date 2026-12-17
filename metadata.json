@@ -1,0 +1,6 @@
+{
+  "name": "Alden & Brooks Advisory",
+  "description": "Integrated US legal counsel, CPA tax & accounting, and mortgage advisory firm serving Austin, TX and remote clients nationwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
